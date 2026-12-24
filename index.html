@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#287a72">
+<meta name="description" content="پیاری کہانیاں — بچوں کے لیے خوبصورت اردو کہانیاں، آواز، سوالات اور مزے دار سرگرمیاں۔">
+<title>پیاری کہانیاں | بچوں کی کہانیوں کی دنیا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3faf7;--paper:#fff;--ink:#183b38;--muted:#64817b;--line:#dcece5;--brand:#287a72;--brand2:#e7f5ee;--gold:#f5b942;--pink:#ffe8ed;--shadow:0 12px 34px rgba(31,83,72,.09);--radius:24px}
+:root[data-theme="night"]{--bg:#101d27;--paper:#192b37;--ink:#eff8f4;--muted:#adc4bd;--line:#304752;--brand:#69c6ae;--brand2:#203e3c;--pink:#49313d;--shadow:0 12px 34px rgba(0,0,0,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:radial-gradient(circle at 8% 0%,rgba(255,214,153,.25),transparent 25%),var(--bg);color:var(--ink);font-family:"Noto Nastaliq Urdu",serif;line-height:2.15}
+button,input{font:inherit}
+button{cursor:pointer}
+.wrap{width:min(100% - 28px,920px);margin:auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:1.05rem}
+.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:15px;background:var(--brand2);font-size:1.5rem}
+.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.lang-wrap{display:flex;align-items:center;gap:4px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:3px 8px;font-size:.85rem}.lang-wrap select{border:0;background:transparent;color:var(--ink);max-width:105px;outline:none;font-size:.82rem}
+.icon-btn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:14px;padding:7px 12px;min-height:42px}
+.hero{position:relative;overflow:hidden;border-radius:32px;padding:28px 24px 24px;background:linear-gradient(125deg,#1f6e68,#48a58a 62%,#9bcf9d);color:#fff;box-shadow:var(--shadow)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff18}
+.hero:before{width:230px;height:230px;left:-75px;top:-105px}
+.hero:after{width:140px;height:140px;right:-55px;bottom:-75px}
+.hero-inner{position:relative;z-index:1;max-width:650px}
+.eyebrow{display:inline-block;background:#ffffff24;border:1px solid #ffffff40;border-radius:99px;padding:2px 13px;font-size:.78rem}
+.hero h1{font-size:clamp(1.8rem,6vw,3rem);line-height:1.8;margin:8px 0 2px;color:#fff}
+.hero p{margin:0 0 15px;color:#effff7}
+.hero-cta{display:flex;gap:9px;flex-wrap:wrap}
+.btn{border:0;border-radius:14px;padding:8px 18px;font-weight:700;transition:.18s transform,.18s opacity}
+.btn:active{transform:scale(.97)}
+.btn-light{background:#fff;color:#23685f}
+.btn-glass{background:#ffffff20;color:#fff;border:1px solid #ffffff55}
+.hero-art{position:absolute;left:5%;bottom:4px;font-size:clamp(3rem,10vw,6rem);filter:drop-shadow(0 8px 10px #164e3c44)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:10px;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:Nunito,sans-serif;font-size:1.25rem;color:var(--brand);line-height:1.4}
+.stat span{font-size:.76rem;color:var(--muted)}
+.ad-slot{margin:18px 0;padding:12px;border:1.5px dashed #a8c9bd;border-radius:16px;background:var(--paper);text-align:center;color:var(--muted);font-size:.78rem}
+.ad-slot small{display:block;font-family:Nunito,sans-serif;letter-spacing:.08em;font-size:.65rem;opacity:.75}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:25px 2px 12px}
+.section-head h2{font-size:1.35rem;margin:0}
+.section-head p{font-size:.78rem;color:var(--muted);margin:0}
+.tools{display:grid;grid-template-columns:1fr auto;gap:9px;margin:12px 0}
+.search{width:100%;border:1px solid var(--line);border-radius:15px;padding:8px 14px;background:var(--paper);color:var(--ink);outline:none}
+.search:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 15%,transparent)}
+.filter{border:1px solid var(--line);border-radius:15px;background:var(--paper);color:var(--ink);padding:6px 12px}
+.story-list{display:grid;gap:13px}
+.story{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.story summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer}
+.story summary::-webkit-details-marker{display:none}
+.story summary:after{content:"＋";margin-inline-start:auto;color:var(--brand);font-family:Nunito,sans-serif;font-size:1.35rem}
+.story[open] summary:after{content:"−"}
+.story-icon{width:54px;height:54px;flex:0 0 54px;border-radius:18px;background:var(--iconbg,#e8f4ed);display:grid;place-items:center;font-size:1.9rem}
+.story-title{font-weight:700;font-size:1rem;line-height:2}
+.story-meta{font-size:.72rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.story-body{padding:0 17px 17px;border-top:1px solid var(--line)}
+.story-text{font-size:.94rem;line-height:2.45}
+.story-text p{margin:12px 0}
+.lesson{background:var(--brand2);border-radius:14px;padding:9px 13px;color:var(--ink);font-weight:700}
+.story-controls{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}
+.control{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:13px;padding:6px 13px;font-size:.83rem}
+.control.primary{background:var(--brand);border-color:var(--brand);color:white}
+.control:disabled{opacity:.45;cursor:not-allowed}
+.audio-status{font-size:.75rem;color:var(--muted);min-height:1.8em}
+.quiz{margin-top:16px;padding:14px;border-radius:18px;background:linear-gradient(135deg,var(--brand2),var(--paper));border:1px solid var(--line)}
+.quiz h3{margin:0 0 7px;font-size:1rem}
+.answers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.answer{border:1px solid var(--line);border-radius:13px;background:var(--paper);color:var(--ink);padding:7px 5px;font-size:.82rem}
+.answer.correct{background:#d9f6df;border-color:#61b879;color:#155b2c}
+.answer.wrong{background:#ffe4e4;border-color:#e99;color:#8b2626}
+.quiz-msg{min-height:2em;margin:7px 0 0;font-size:.82rem;font-weight:700}
+.balloon-burst{position:relative;height:0;pointer-events:none}
+.balloon{position:absolute;bottom:0;font-size:1.5rem;animation:floatUp 1.5s ease-out forwards}
+@keyframes floatUp{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-125px) rotate(18deg) scale(1.15);opacity:0}}
+.no-results{display:none;padding:20px;text-align:center;color:var(--muted);background:var(--paper);border-radius:18px}
+.footer{margin:28px 0 18px;padding:20px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.78rem}
+.footer-links{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:8px}
+.footer a{color:var(--brand);text-decoration:none}
+.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;background:#173f39;color:white;padding:9px 16px;border-radius:99px;z-index:20;transition:.25s;pointer-events:none;font-size:.8rem}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none!important}
+@media(min-width:700px){.story-list{grid-template-columns:1fr 1fr}.story{align-self:start}.hero{padding:34px}.story[open]{grid-column:span 2}}
+@media(max-width:420px){.hero-art{opacity:.45}.stats{gap:7px}.stat{padding:8px 3px}.answers{grid-template-columns:1fr}.tools{grid-template-columns:1fr auto}}
+@media(max-width:480px){.topbar{align-items:flex-start}.top-actions{justify-content:flex-end}.lang-wrap select{max-width:82px}.answers{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topbar" aria-label="مرکزی مینو">
+    <div class="brand"><span class="brand-mark">📚</span><span>پیاری کہانیاں</span></div>
+    <div class="top-actions">
+      <label class="lang-wrap" for="languageSelect">🌐 <select id="languageSelect" aria-label="Choose language"><option value="ur">اردو</option><option value="en">English</option><option value="ar">العربية</option><option value="es">Español</option><option value="hi">हिन्दी</option></select></label>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="تھیم تبدیل کریں">🌙</button>
+      <button class="icon-btn" id="stopAllBtn" type="button">⏹ آواز بند</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">ننھے قارئین کے لیے ایک پیاری دنیا</span>
+      <h1>کہانی سنو، خوشی سمیٹو! ✨</h1>
+      <p>ہر کہانی میں ایک نیا خیال، ایک خوبصورت سبق اور ڈھیروں مسکراہٹیں۔</p>
+      <div class="hero-cta">
+        <button class="btn btn-light" type="button" onclick="document.getElementById('stories').scrollIntoView({behavior:'smooth'})">کہانیاں پڑھیں ↓</button>
+        <button class="btn btn-glass" type="button" onclick="document.getElementById('howto').scrollIntoView({behavior:'smooth'})">کیسے کھیلیں؟</button>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">🦊🌙</div>
+  </header>
+
+  <section class="stats" aria-label="آپ کی کارکردگی">
+    <div class="stat"><b id="readCount">۰</b><span>پڑھی گئی کہانیاں</span></div>
+    <div class="stat"><b id="starCount">۰ ⭐</b><span>حاصل کردہ ستارے</span></div>
+    <div class="stat"><b id="quizCount">۰</b><span>درست جواب</span></div>
+  </section>
+
+  <!-- Adsterra: منظوری کے بعد اپنا اصل ad code صرف اس خانے میں لگائیں۔ -->
+  <div class="ad-slot" aria-label="اشتہار کی جگہ"><small>ADVERTISEMENT</small>اشتہار کی جگہ</div>
+
+  <section id="stories">
+    <div class="section-head"><div><h2>آج کی پیاری کہانیاں 🌼</h2><p>اپنی پسند کی کہانی کھولیں اور سنیں۔</p></div></div>
+    <div class="tools">
+      <input class="search" id="searchInput" type="search" placeholder="🔎 کہانی تلاش کریں..." aria-label="کہانی تلاش کریں">
+      <select class="filter" id="filterSelect" aria-label="کہانیوں کی قسم">
+        <option value="all">تمام</option><option value="bedtime">سونے سے پہلے</option><option value="lesson">اچھے سبق</option>
+      </select>
+    </div>
+
+    <div class="story-list" id="storyList">
+      <details class="story" data-id="moon" data-category="bedtime" style="--iconbg:#fff0d8">
+        <summary><span class="story-icon">🌙</span><span><span class="story-title">چاند کی سیر</span><span class="story-meta"><span>سونے والی کہانی</span><span>⏱ تقریباً ۲ منٹ</span></span></span></summary>
+        <div class="story-body">
+          <div class="story-text">
+            <p>رات ہو گئی تھی۔ ننھا علی بستر پر لیٹا چاند کو دیکھ رہا تھا۔ اچانک ایک نرم سا بادل کھڑکی پر آ کر رکا اور آہستہ سے بولا، “آؤ، سیر کو چلیں۔”</p>
+            <p>علی بادل پر لیٹ گیا۔ بادل روئی جیسا نرم تھا۔ وہ آہستہ آہستہ اوپر اٹھا۔ نیچے گھروں کی بتیاں ایک ایک کر کے بجھ رہی تھیں۔</p>
+            <p>راستے میں چڑیاں اپنے گھونسلوں میں سو رہی تھیں۔ مچھلیاں تالاب میں آرام کر رہی تھیں۔ ننھا خرگوش اپنی امی کے پاس سو رہا تھا۔</p>
+            <p>چاند نے مسکرا کر کہا، “سب آرام کر رہے ہیں۔ اب تم بھی آنکھیں بند کرو۔ ایک گہرا سانس لو، اور ایک اور۔”</p>
+            <p>بادل علی کو واپس اس کے بستر پر لے آیا۔ علی کی پلکیں بھاری ہو گئیں۔ وہ مسکرایا، کروٹ لی اور میٹھی نیند سو گیا۔ شب بخیر!</p>
+          </div>
+          <div class="story-controls">
+            <button class="control primary playBtn" type="button">▶ کہانی سنیں</button>
+            <button class="control pauseBtn" type="button" disabled>⏸ روکیں</button>
+            <button class="control resumeBtn" type="button" disabled>▶ دوبارہ چلائیں</button>
+            <button class="control stopBtn" type="button" disabled>⏹ بند کریں</button>
+          </div><div class="audio-status" aria-live="polite">آواز چلانے کے لیے “کہانی سنیں” دبائیں۔</div>
+          <div class="lesson">🌟 پیارا پیغام: آرام کرنا اور اچھی نیند لینا ضروری ہے۔</div>
+          <div class="quiz" data-answer="بادل" data-options="بادل|کشتی|گاڑی">
+            <h3>❓ علی کس پر بیٹھ کر سیر کو گیا؟</h3><div class="answers"></div><p class="quiz-msg" aria-live="polite"></p><div class="balloon-burst"></div>
+          </div>
+        </div>
+      </details>
+
+      <details class="story" data-id="turtle" data-category="lesson" style="--iconbg:#e3f5df">
+        <summary><span class="story-icon">🐢</span><span><span class="story-title">صبر والا کچھوا</span><span class="story-meta"><span>صبر کا سبق</span><span>⏱ تقریباً ۱ منٹ</span></span></span></summary>
+        <div class="story-body">
+          <div class="story-text"><p>ایک باغ میں ننھا کچھوا رہتا تھا۔ ایک دن اس نے نرم مٹی میں ایک بیج بویا۔ وہ روز صبح اسے پانی دیتا اور خوشی سے دیکھتا کہ شاید آج پودا نکل آئے۔</p><p>کئی دن گزر گئے مگر مٹی ویسی ہی رہی۔ کچھوے کے دوست بولے، “یہ بیج کبھی نہیں اگے گا!” مگر کچھوے نے ہمت نہ ہاری۔</p><p>ایک صبح مٹی سے ننھا سا سبز پودا باہر نکلا۔ کچھوا خوشی سے اچھل پڑا۔ اس نے پودے کی دیکھ بھال جاری رکھی، یہاں تک کہ وہ ایک خوبصورت درخت بن گیا۔</p></div>
+          <div class="story-controls"><button class="control primary playBtn" type="button">▶ کہانی سنیں</button><button class="control pauseBtn" type="button" disabled>⏸ روکیں</button><button class="control resumeBtn" type="button" disabled>▶ دوبارہ چلائیں</button><button class="control stopBtn" type="button" disabled>⏹ بند کریں</button></div><div class="audio-status" aria-live="polite">آواز چلانے کے لیے “کہانی سنیں” دبائیں۔</div>
+          <div class="lesson">🌟 سبق: صبر اور مستقل مزاجی کا پھل میٹھا ہوتا ہے۔</div>
+          <div class="quiz" data-answer="بیج" data-options="بیج|پتھر|کھلونا"><h3>❓ کچھوے نے کیا بویا؟</h3><div class="answers"></div><p class="quiz-msg" aria-live="polite"></p><div class="balloon-burst"></div></div>
+        </div>
+      </details>
+
+      <details class="story" data-id="bird" data-category="lesson" style="--iconbg:#e2f2ff">
+        <summary><span class="story-icon">🐦</span><span><span class="story-title">چڑیا کی بانٹ</span><span class="story-meta"><span>مل بانٹ کر رہنا</span><span>⏱ تقریباً ۱ منٹ</span></span></span></summary>
+        <div class="story-body">
+          <div class="story-text"><p>ایک دن ننھی چڑیا کو باغ میں روٹی کا ایک ٹکڑا ملا۔ وہ خوشی خوشی اسے اپنے گھونسلے کی طرف لے جا رہی تھی کہ راستے میں اسے اپنی سہیلی چڑیا ملی۔</p><p>سہیلی بھوکی تھی۔ ننھی چڑیا نے سوچا اور فوراً روٹی کے دو حصے کر دیے۔ اس نے آدھی روٹی اپنی سہیلی کو دے دی۔ دونوں نے مل کر کھانا کھایا۔</p><p>اگلے دن سہیلی چڑیا اس کے لیے میٹھے دانے لے آئی۔ دونوں نے خوشی خوشی دوستی نبھائی۔</p></div>
+          <div class="story-controls"><button class="control primary playBtn" type="button">▶ کہانی سنیں</button><button class="control pauseBtn" type="button" disabled>⏸ روکیں</button><button class="control resumeBtn" type="button" disabled>▶ دوبارہ چلائیں</button><button class="control stopBtn" type="button" disabled>⏹ بند کریں</button></div><div class="audio-status" aria-live="polite">آواز چلانے کے لیے “کہانی سنیں” دبائیں۔</div>
+          <div class="lesson">🌟 سبق: بانٹنے سے محبت اور دوستی بڑھتی ہے۔</div>
+          <div class="quiz" data-answer="آدھی روٹی" data-options="آدھی روٹی|پھول|کھلونا"><h3>❓ چڑیا نے سہیلی کو کیا دیا؟</h3><div class="answers"></div><p class="quiz-msg" aria-live="polite"></p><div class="balloon-burst"></div></div>
+        </div>
+      </details>
+
+      <div class="ad-slot"><small>ADVERTISEMENT</small>اشتہار کی جگہ</div>
+
+      <details class="story" data-id="glass" data-category="lesson" style="--iconbg:#fff0f0">
+        <summary><span class="story-icon">🥛</span><span><span class="story-title">ٹوٹا ہوا گلاس</span><span class="story-meta"><span>سچ بولنے کا سبق</span><span>⏱ تقریباً ۲ منٹ</span></span></span></summary>
+        <div class="story-body">
+          <div class="story-text"><p>شانزہ گھر میں کھیل رہی تھی کہ اچانک اس کا ہاتھ میز سے ٹکرا گیا اور امی کا پسندیدہ گلاس نیچے گر کر ٹوٹ گیا۔ وہ ڈر گئی اور سوچنے لگی کہ کہیں امی ناراض نہ ہو جائیں۔</p><p>اس کے دل میں خیال آیا کہ کہہ دے گلاس بلی نے توڑا ہے۔ پھر اسے یاد آیا کہ جھوٹ بولنا اچھی بات نہیں۔ اس نے ہمت کی اور امی آمنہ کو سچ بتا دیا۔</p><p>امی نے اسے پیار سے گلے لگایا اور کہا، “گلاس نیا آ سکتا ہے، مگر تمہاری سچائی بہت قیمتی ہے۔ آئندہ ٹوٹے ہوئے شیشے کو ہاتھ نہیں لگانا، مجھے بلا لینا۔” شانزہ نے وعدہ کیا۔</p></div>
+          <div class="story-controls"><button class="control primary playBtn" type="button">▶ کہانی سنیں</button><button class="control pauseBtn" type="button" disabled>⏸ روکیں</button><button class="control resumeBtn" type="button" disabled>▶ دوبارہ چلائیں</button><button class="control stopBtn" type="button" disabled>⏹ بند کریں</button></div><div class="audio-status" aria-live="polite">آواز چلانے کے لیے “کہانی سنیں” دبائیں۔</div>
+          <div class="lesson">🌟 سبق: ہمیشہ سچ بولو، اور ٹوٹی چیزوں سے احتیاط کرو۔</div>
+          <div class="quiz" data-answer="سچ" data-options="سچ|جھوٹ|خاموشی"><h3>❓ شانزہ نے امی کو کیا بتایا؟</h3><div class="answers"></div><p class="quiz-msg" aria-live="polite"></p><div class="balloon-burst"></div></div>
+        </div>
+      </details>
+
+      <details class="story" data-id="fox" data-category="lesson" style="--iconbg:#fff0dc">
+        <summary><span class="story-icon">🦊</span><span><span class="story-title">چھوٹی لومڑی اور کھویا ستارہ</span><span class="story-meta"><span>مدد کرنے کا سبق</span><span>⏱ تقریباً ۲ منٹ</span></span></span></summary>
+        <div class="story-body">
+          <div class="story-text"><p>برف والے جنگل میں ایک چھوٹی لومڑی رہتی تھی۔ ایک شام اسے جھاڑیوں کے پاس ننھا سا ستارہ ملا جو اداس تھا۔ ستارہ آسمان کا راستہ بھول گیا تھا۔</p><p>لومڑی نے اسے نرمی سے اٹھایا اور اونچی پہاڑی کی طرف چل پڑی۔ راستہ لمبا اور برف سے بھرا تھا، مگر لومڑی نے ہمت نہ ہاری۔ وہ چلتی رہی اور ستارے کو حوصلہ دیتی رہی۔</p><p>آخرکار وہ چوٹی پر پہنچ گئے۔ ستارہ خوشی سے چمکا اور آسمان میں اپنے گھر لوٹ گیا۔ اس دن کے بعد وہ ہر رات لومڑی کے لیے خاص روشنی بکھیرتا رہا۔</p></div>
+          <div class="story-controls"><button class="control primary playBtn" type="button">▶ کہانی سنیں</button><button class="control pauseBtn" type="button" disabled>⏸ روکیں</button><button class="control resumeBtn" type="button" disabled>▶ دوبارہ چلائیں</button><button class="control stopBtn" type="button" disabled>⏹ بند کریں</button></div><div class="audio-status" aria-live="polite">آواز چلانے کے لیے “کہانی سنیں” دبائیں۔</div>
+          <div class="lesson">🌟 سبق: ضرورت مند کی مدد کرنا نیکی ہے۔</div>
+          <div class="quiz" data-answer="ستارے" data-options="ستارے|شیر|خرگوش"><h3>❓ لومڑی نے کس کی مدد کی؟</h3><div class="answers"></div><p class="quiz-msg" aria-live="polite"></p><div class="balloon-burst"></div></div>
+        </div>
+      </details>
+
+      <details class="story" data-id="ant" data-category="lesson" style="--iconbg:#f0eaff">
+        <summary><span class="story-icon">🐜</span><span><span class="story-title">ننھی چیونٹی</span><span class="story-meta"><span>محنت اور اتفاق</span><span>⏱ تقریباً ۱ منٹ</span></span></span></summary>
+        <div class="story-body">
+          <div class="story-text"><p>ایک ننھی چیونٹی روٹی کا بڑا ٹکڑا اپنے گھر لے جا رہی تھی۔ ٹکڑا بہت بھاری تھا، اس لیے وہ بار بار اس کے ہاتھ سے گر جاتا۔</p><p>کچھ چیونٹیوں نے کہا، “اسے چھوڑ دو، یہ تم سے نہیں اٹھے گا۔” ننھی چیونٹی نے جواب دیا، “میں ایک بار اور کوشش کروں گی۔”</p><p>اس کی آواز سن کر اس کی سہیلیاں مدد کے لیے آ گئیں۔ سب نے مل کر روٹی اٹھائی اور خوشی خوشی گھر پہنچا دی۔ ننھی چیونٹی نے سب کا شکریہ ادا کیا۔</p></div>
+          <div class="story-controls"><button class="control primary playBtn" type="button">▶ کہانی سنیں</button><button class="control pauseBtn" type="button" disabled>⏸ روکیں</button><button class="control resumeBtn" type="button" disabled>▶ دوبارہ چلائیں</button><button class="control stopBtn" type="button" disabled>⏹ بند کریں</button></div><div class="audio-status" aria-live="polite">آواز چلانے کے لیے “کہانی سنیں” دبائیں۔</div>
+          <div class="lesson">🌟 سبق: محنت، ہمت اور اتفاق سے مشکل کام آسان ہو جاتا ہے۔</div>
+          <div class="quiz" data-answer="روٹی" data-options="روٹی|پھول|پتھر"><h3>❓ چیونٹی کیا لے جا رہی تھی؟</h3><div class="answers"></div><p class="quiz-msg" aria-live="polite"></p><div class="balloon-burst"></div></div>
+        </div>
+      </details>
+    </div>
+    <div class="no-results" id="noResults">اس نام کی کوئی کہانی نہیں ملی۔ کوئی دوسرا لفظ تلاش کریں۔</div>
+  </section>
+
+  <div class="ad-slot"><small>ADVERTISEMENT</small>اشتہار کی جگہ</div>
+
+  <section id="howto" class="quiz" style="margin-top:24px">
+    <h2 style="font-size:1.15rem;margin:0 0 5px">🎈 کھیلنے کا طریقہ</h2>
+    <p style="font-size:.85rem;margin:0">کہانی کھولیں، آواز سنیں، پھر نیچے دیا گیا سوال حل کریں۔ درست جواب پر آپ کو ایک ستارہ ملے گا اور رنگ برنگے غبارے اڑیں گے۔ آپ کے ستارے اسی ڈیوائس کے براؤزر میں محفوظ رہیں گے۔</p>
+  </section>
+
+  <footer class="footer">
+    <div style="font-size:1.8rem">📚 🌙 🦊</div>
+    <strong>پیاری کہانیاں</strong>
+    <div>چھوٹی کہانیاں، بڑے سبق۔</div>
+    <div class="footer-links"><a href="privacy.html">پرائیویسی پالیسی</a><a href="about.html">ہمارے بارے میں</a><a href="mailto:hello@example.com">رابطہ</a><a href="https://youtube.com/@asadeditsyaar" target="_blank" rel="noopener">یوٹیوب چینل</a></div>
+    <div>© <span id="year"></span> پیاری کہانیاں — جملہ حقوق محفوظ ہیں۔</div>
+    <small>والدین کی نگرانی میں استعمال کے لیے بنائی گئی ویب سائٹ۔</small>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+"use strict";
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const urDigits=n=>String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+const stories=$$(".story");
+let completed={},stars={},correctTotal=0;
+try{completed=JSON.parse(localStorage.getItem("pk_read")||"{}");stars=JSON.parse(localStorage.getItem("pk_stars")||"{}");correctTotal=Number(localStorage.getItem("pk_correct")||0)}catch(e){}
+function save(){try{localStorage.setItem("pk_read",JSON.stringify(completed));localStorage.setItem("pk_stars",JSON.stringify(stars));localStorage.setItem("pk_correct",String(correctTotal))}catch(e){}}
+function updateStats(){$("#readCount").textContent=urDigits(Object.keys(completed).length);$("#starCount").textContent=urDigits(Object.keys(stars).length)+" ⭐";$("#quizCount").textContent=urDigits(correctTotal)}
+updateStats();$("#year").textContent=new Date().getFullYear();
+let toastTimer;function toast(msg){let t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2300)}
+// Theme preference
+let theme="day";try{theme=localStorage.getItem("pk_theme")||"day"}catch(e){}
+function setTheme(){document.documentElement.dataset.theme=theme==="night"?"night":"day";$("#themeBtn").textContent=theme==="night"?"☀️":"🌙"}
+setTheme();$("#themeBtn").addEventListener("click",()=>{theme=theme==="night"?"day":"night";try{localStorage.setItem("pk_theme",theme)}catch(e){}setTheme()});
+// Search and filters
+function filterStories(){let q=$("#searchInput").value.trim().toLocaleLowerCase(),cat=$("#filterSelect").value,visible=0;stories.forEach(d=>{let match=d.textContent.toLocaleLowerCase().includes(q)&&(cat==="all"||d.dataset.category===cat);d.classList.toggle("hidden",!match);if(match)visible++});$("#noResults").style.display=visible?"none":"block"}
+$("#searchInput").addEventListener("input",filterStories);$("#filterSelect").addEventListener("change",filterStories);
+// Audio playback: uses speech voices installed by the visitor's browser/device.
+// Never substitutes Hindi text/voice for Urdu content.
+const synth=window.speechSynthesis;let active=null,utterances=[],utteranceIndex=0,paused=false;
+function storyText(card){return $$(".story-text p",card).map(p=>p.textContent.trim()).join(" ")}
+function status(card,msg){let el=$(".audio-status",card);if(el)el.textContent=msg}
+function controls(card,state){$(".playBtn",card).disabled=state==="playing"||state==="paused";$(".pauseBtn",card).disabled=state!=="playing";$(".resumeBtn",card).disabled=state!=="paused";$(".stopBtn",card).disabled=state==="idle"}
+function stopAudio(message){if(synth)synth.cancel();if(active){controls(active,"idle");status(active,message||"آواز روک دی گئی۔")}active=null;utterances=[];utteranceIndex=0;paused=false}
+function speakNext(){
+ if(!active||!synth)return;
+ if(utteranceIndex>=utterances.length){let done=active;active=null;controls(done,"idle");status(done,"کہانی مکمل ہو گئی! شاباش 🌟");return}
+ let u=utterances[utteranceIndex++];u.onend=()=>{if(active&&!paused)speakNext()};
+ u.onerror=e=>{if(e.error!=="canceled"&&e.error!=="interrupted"){let c=active;stopAudio("اس ڈیوائس پر آواز دستیاب نہیں۔ براہِ کرم Chrome یا کوئی دوسری اردو آواز آزمائیں۔");toast("آواز چلانے میں مسئلہ ہوا۔")}};
+ synth.speak(u);
+}
+function startAudio(card){
+ if(!synth||!window.SpeechSynthesisUtterance){status(card,"آپ کے براؤزر میں آواز چلانے کی سہولت موجود نہیں۔ Chrome میں کھول کر دیکھیں۔");return}
+ stopAudio("پچھلی آواز بند کر دی گئی۔");active=card;paused=false;utteranceIndex=0;
+ const text=storyText(card);
+ // Split into short sentences so browser playback remains responsive.
+ const parts=text.match(/[^۔!?؟]+[۔!?؟]?/g)||[text];
+ utterances=parts.filter(x=>x.trim()).map(part=>{let u=new SpeechSynthesisUtterance(part.trim());u.lang=window.pkVoiceLang||"ur-PK";u.rate=.82;u.pitch=1;return u});
+ const voices=synth.getVoices();const wanted=(window.pkVoiceLang||"ur-PK").toLowerCase().split("-")[0];const urVoice=voices.find(v=>v.lang.toLowerCase().startsWith(wanted+"-")||v.lang.toLowerCase()===wanted)||voices.find(v=>v.lang.toLowerCase().startsWith(wanted));if(urVoice)utterances.forEach(u=>u.voice=urVoice);
+ controls(card,"playing");status(card,urVoice?"آواز چل رہی ہے…":"آپ کے فون میں اس زبان کی مخصوص آواز نہیں ملی؛ دستیاب ڈیفالٹ آواز استعمال ہو سکتی ہے۔");speakNext();
+}
+stories.forEach(card=>{
+ card.addEventListener("toggle",()=>{if(card.open){completed[card.dataset.id]=1;save();updateStats()}else if(active===card)stopAudio("کہانی بند کر دی گئی۔")});
+ $(".playBtn",card).addEventListener("click",()=>startAudio(card));
+ $(".pauseBtn",card).addEventListener("click",()=>{if(active===card&&synth){synth.pause();paused=true;controls(card,"paused");status(card,"آواز روک دی گئی ہے۔ دوبارہ چلانے کے لیے بٹن دبائیں۔")}});
+ $(".resumeBtn",card).addEventListener("click",()=>{if(active===card&&synth){synth.resume();paused=false;controls(card,"playing");status(card,"کہانی دوبارہ چل رہی ہے…")}});
+ $(".stopBtn",card).addEventListener("click",()=>stopAudio("آواز بند کر دی گئی۔"));
+ const quiz=$(".quiz",card),answers=$(".answers",quiz),msg=$(".quiz-msg",quiz);
+ const opts=quiz.dataset.options.split("|");opts.sort(()=>Math.random()-.5);
+ opts.forEach(opt=>{let b=document.createElement("button");b.type="button";b.className="answer";b.textContent=opt;b.addEventListener("click",()=>{
+  if(quiz.dataset.done==="yes")return;
+  if(opt===quiz.dataset.answer){quiz.dataset.done="yes";b.classList.add("correct");msg.textContent="🎉 شاباش! بالکل درست جواب۔ آپ نے ایک ستارہ جیت لیا!";if(!stars[card.dataset.id]){stars[card.dataset.id]=1;correctTotal++;save();updateStats()}balloons($(".balloon-burst",quiz));$$(".answer",quiz).forEach(x=>x.disabled=true)}
+  else{b.classList.add("wrong");msg.textContent="کوئی بات نہیں! دوبارہ کوشش کریں۔";setTimeout(()=>b.classList.remove("wrong"),650)}
+ });answers.appendChild(b)});
+});
+function balloons(box){const emojis=["🎈","🎈","🎉","⭐","🎈","✨"];emojis.forEach((e,i)=>{let s=document.createElement("span");s.className="balloon";s.textContent=e;s.style.right=(8+i*13)+"%";s.style.animationDelay=(i*.08)+"s";box.appendChild(s);setTimeout(()=>s.remove(),1900)})}
+$("#stopAllBtn").addEventListener("click",()=>{stopAudio("تمام آواز بند کر دی گئی۔");toast("آواز بند کر دی گئی۔")});
+window.addEventListener("beforeunload",()=>{if(synth)synth.cancel()});
+})();
+</script>
+<script>
+/* Multilingual story layer: complete human-written starter translations. Speech uses voices installed on each visitor's device. */
+(function(){
+const L={
+ur:{dir:'rtl',name:'پیاری کہانیاں',tag:'ننھے قارئین کے لیے ایک پیاری دنیا',hero:'کہانی سنو، خوشی سمیٹو! ✨',intro:'ہر کہانی میں ایک نیا خیال، ایک خوبصورت سبق اور ڈھیروں مسکراہٹیں۔',read:'کہانیاں پڑھیں ↓',how:'کیسے کھیلیں؟',stories:'آج کی پیاری کہانیاں 🌼',hint:'اپنی پسند کی کہانی کھولیں اور سنیں۔',search:'🔎 کہانی تلاش کریں...',all:'تمام',bed:'سونے سے پہلے',lessonFilter:'اچھے سبق',readLabel:'پڑھی گئی کہانیاں',starLabel:'حاصل کردہ ستارے',quizLabel:'درست جواب',play:'▶ کہانی سنیں',pause:'⏸ روکیں',resume:'▶ دوبارہ چلائیں',stop:'⏹ بند کریں',wait:'آواز چلانے کے لیے “کہانی سنیں” دبائیں۔',correct:'🎉 شاباش! بالکل درست جواب۔ آپ نے ایک ستارہ جیت لیا!',wrong:'کوئی بات نہیں! دوبارہ کوشش کریں۔',done:'کہانی مکمل ہو گئی! شاباش 🌟',no:'اس نام کی کوئی کہانی نہیں ملی۔ کوئی دوسرا لفظ تلاش کریں۔',ad:'اشتہار کی جگہ',howTitle:'🎈 کھیلنے کا طریقہ',howText:'کہانی کھولیں، آواز سنیں، پھر نیچے دیا گیا سوال حل کریں۔ درست جواب پر آپ کو ایک ستارہ ملے گا اور رنگ برنگے غبارے اڑیں گے۔',footer:'چھوٹی کہانیاں، بڑے سبق۔',storiesData:{moon:['چاند کی سیر','رات ہو گئی تھی۔ ننھا علی بستر پر لیٹا چاند کو دیکھ رہا تھا۔ اچانک ایک نرم سا بادل کھڑکی پر آ کر رکا اور آہستہ سے بولا، “آؤ، سیر کو چلیں۔” علی بادل پر لیٹ گیا۔ بادل روئی جیسا نرم تھا۔ وہ آہستہ آہستہ اوپر اٹھا۔ نیچے گھروں کی بتیاں ایک ایک کر کے بجھ رہی تھیں۔ راستے میں چڑیاں اپنے گھونسلوں میں سو رہی تھیں۔ مچھلیاں تالاب میں آرام کر رہی تھیں۔ ننھا خرگوش اپنی امی کے پاس سو رہا تھا۔ چاند نے مسکرا کر کہا، “سب آرام کر رہے ہیں۔ اب تم بھی آنکھیں بند کرو۔ ایک گہرا سانس لو، اور ایک اور۔” بادل علی کو واپس اس کے بستر پر لے آیا۔ علی کی پلکیں بھاری ہو گئیں۔ وہ مسکرایا، کروٹ لی اور میٹھی نیند سو گیا۔ شب بخیر!','پیارا پیغام: آرام کرنا اور اچھی نیند لینا ضروری ہے۔','علی کس پر بیٹھ کر سیر کو گیا؟',['بادل','کشتی','گاڑی'],'بادل'],turtle:['صبر والا کچھوا','ایک باغ میں ننھا کچھوا رہتا تھا۔ ایک دن اس نے نرم مٹی میں ایک بیج بویا۔ وہ روز صبح اسے پانی دیتا اور انتظار کرتا۔ کئی دن گزر گئے مگر کچھ نہ اگا۔ دوستوں نے کہا کہ بیج کبھی نہیں اگے گا، مگر کچھوے نے ہمت نہ ہاری۔ ایک صبح مٹی سے ننھا سا سبز پودا باہر نکلا۔ کچھوا خوشی سے اچھل پڑا اور پودے کی دیکھ بھال کرتا رہا، یہاں تک کہ وہ خوبصورت درخت بن گیا۔','سبق: صبر اور مستقل مزاجی کا پھل میٹھا ہوتا ہے۔','کچھوے نے کیا بویا؟',['بیج','پتھر','کھلونا'],'بیج'],bird:['چڑیا کی بانٹ','ایک دن ننھی چڑیا کو باغ میں روٹی کا ایک ٹکڑا ملا۔ راستے میں اسے اپنی بھوکی سہیلی ملی۔ ننھی چڑیا نے فوراً روٹی کے دو حصے کیے اور آدھی روٹی سہیلی کو دے دی۔ دونوں نے مل کر کھانا کھایا۔ اگلے دن سہیلی چڑیا اس کے لیے میٹھے دانے لے آئی۔ دونوں نے خوشی خوشی دوستی نبھائی۔','سبق: بانٹنے سے محبت اور دوستی بڑھتی ہے۔','چڑیا نے سہیلی کو کیا دیا؟',['آدھی روٹی','پھول','کھلونا'],'آدھی روٹی'],glass:['ٹوٹا ہوا گلاس','شانزہ گھر میں کھیل رہی تھی کہ اس کا ہاتھ میز سے ٹکرا گیا اور امی کا پسندیدہ گلاس ٹوٹ گیا۔ وہ ڈر گئی اور سوچنے لگی کہ کہیں امی ناراض نہ ہوں۔ اس نے پہلے جھوٹ بولنے کا سوچا، پھر ہمت کر کے امی کو سچ بتا دیا۔ امی نے اسے پیار سے گلے لگایا اور کہا، “گلاس نیا آ سکتا ہے، مگر تمہاری سچائی بہت قیمتی ہے۔ ٹوٹے شیشے کو ہاتھ نہ لگانا، مجھے بلا لینا۔”','سبق: ہمیشہ سچ بولو اور ٹوٹی چیزوں سے احتیاط کرو۔','شانزہ نے امی کو کیا بتایا؟',['سچ','جھوٹ','خاموشی'],'سچ'],fox:['چھوٹی لومڑی اور کھویا ستارہ','برف والے جنگل میں ایک چھوٹی لومڑی کو ننھا سا ستارہ ملا جو آسمان کا راستہ بھول گیا تھا۔ لومڑی نے اسے نرمی سے اٹھایا اور اونچی پہاڑی کی طرف چل پڑی۔ راستہ لمبا اور برف سے بھرا تھا، مگر لومڑی نے ہمت نہ ہاری۔ آخرکار وہ چوٹی پر پہنچ گئے۔ ستارہ خوشی سے چمکا اور آسمان میں اپنے گھر لوٹ گیا۔ اس دن کے بعد وہ ہر رات لومڑی کے لیے روشنی بکھیرتا رہا۔','سبق: ضرورت مند کی مدد کرنا نیکی ہے۔','لومڑی نے کس کی مدد کی؟',['ستارے','شیر','خرگوش'],'ستارے'],ant:['ننھی چیونٹی','ایک ننھی چیونٹی روٹی کا بڑا ٹکڑا اپنے گھر لے جا رہی تھی۔ ٹکڑا بہت بھاری تھا اور بار بار گر جاتا تھا۔ کچھ چیونٹیوں نے کہا کہ اسے چھوڑ دو، مگر ننھی چیونٹی نے ایک بار پھر کوشش کی۔ اس کی سہیلیاں مدد کے لیے آ گئیں۔ سب نے مل کر روٹی اٹھائی اور خوشی خوشی گھر پہنچا دی۔','سبق: محنت، ہمت اور اتفاق سے مشکل کام آسان ہو جاتا ہے۔','چیونٹی کیا لے جا رہی تھی؟',['روٹی','پھول','پتھر'],'روٹی']}}
+};
+L.en={dir:'ltr',name:'Lovely Stories',tag:'A magical little world for young readers',hero:'Listen to a story, collect a smile! ✨',intro:'Every story brings a new idea, a kind lesson and lots of smiles.',read:'Read stories ↓',how:'How to play?',stories:'Lovely stories for today 🌼',hint:'Open a story you like and listen.',search:'🔎 Search stories...',all:'All',bed:'Bedtime',lessonFilter:'Good lessons',readLabel:'Stories opened',starLabel:'Stars earned',quizLabel:'Correct answers',play:'▶ Listen to story',pause:'⏸ Pause',resume:'▶ Resume',stop:'⏹ Stop',wait:'Press “Listen to story” to hear this story.',correct:'🎉 Great job! Correct answer. You earned a star!',wrong:'That’s okay! Try again.',done:'Story finished! Well done 🌟',no:'No story found. Try another word.',ad:'Advertisement space',howTitle:'🎈 How to play',howText:'Open a story, listen, then answer the question below. A correct answer earns a star and launches colourful balloons.',footer:'Little stories, big lessons.',storiesData:{
+moon:['A Trip to the Moon','It was bedtime. Little Ali was looking at the moon from his bed when a soft cloud stopped by his window and whispered, “Come, let’s go for a ride.” Ali lay on the fluffy cloud as it floated into the sky. Below, the lights in the houses slowly went out. Birds slept in their nests, fish rested in the pond, and a little rabbit slept beside its mother. The moon smiled and said, “Everyone is resting. Close your eyes and take a deep breath.” The cloud brought Ali back to his bed. He smiled, turned over and fell into a sweet sleep. Good night!','Kind message: Rest and a good night’s sleep are important.','What did Ali ride on?',['A cloud','A boat','A car'],'A cloud'],
+turtle:['The Patient Turtle','A little turtle planted a seed in soft garden soil. Every morning he watered it and waited. Many days passed, but nothing appeared. His friends said the seed would never grow, yet the turtle did not give up. One morning, a tiny green shoot appeared. The turtle was delighted and cared for it until it became a beautiful tree.','Lesson: Patience and persistence bring sweet rewards.','What did the turtle plant?',['A seed','A stone','A toy'],'A seed'],
+bird:['The Sharing Bird','One day, a little bird found a piece of bread in the garden. On her way home, she met a hungry friend. The little bird broke the bread in two and shared half with her friend. They ate together happily. The next day, her friend brought her some tasty seeds. Their friendship grew stronger.','Lesson: Sharing makes love and friendship grow.','What did the bird share?',['Half a piece of bread','A flower','A toy'],'Half a piece of bread'],
+glass:['The Broken Glass','Shanza was playing at home when she accidentally knocked her mother’s favourite glass off the table. It broke, and she felt afraid. At first she thought of blaming the cat, but then she gathered courage and told her mother the truth. Her mother hugged her and said, “A glass can be replaced, but honesty is precious. Never touch broken glass; call me instead.”','Lesson: Always tell the truth and stay safe around broken things.','What did Shanza tell her mother?',['The truth','A lie','Nothing'],'The truth'],
+fox:['The Little Fox and the Lost Star','In a snowy forest, a little fox found a tiny star that had lost its way home. The fox gently picked it up and climbed a tall hill. The path was long and snowy, but the fox did not give up. At the top, the star shone brightly and returned to the sky. From then on, it sparkled for the fox every night.','Lesson: Helping someone in need is a kind thing to do.','Who did the fox help?',['A star','A lion','A rabbit'],'A star'],
+ant:['The Little Ant','A little ant was carrying a big piece of bread home. It was so heavy that it kept falling. Some ants told her to give up, but she decided to try once more. Her friends came to help. Together they carried the bread safely home.','Lesson: Hard work, courage and teamwork make difficult tasks easier.','What was the ant carrying?',['Bread','A flower','A stone'],'Bread']}}
+L.ar={dir:'rtl',name:'قصص جميلة',tag:'عالم جميل للقراء الصغار',hero:'استمع إلى قصة واجمع الابتسامات! ✨',intro:'في كل قصة فكرة جديدة ودرس جميل وابتسامات كثيرة.',read:'اقرأ القصص ↓',how:'كيف نلعب؟',stories:'قصص جميلة لهذا اليوم 🌼',hint:'افتح القصة التي تحبها واستمع إليها.',search:'🔎 ابحث عن قصة...',all:'الكل',bed:'قصص قبل النوم',lessonFilter:'دروس جميلة',readLabel:'قصص قرأتها',starLabel:'النجوم المكتسبة',quizLabel:'إجابات صحيحة',play:'▶ استمع إلى القصة',pause:'⏸ إيقاف مؤقت',resume:'▶ متابعة',stop:'⏹ إيقاف',wait:'اضغط للاستماع إلى القصة.',correct:'🎉 أحسنت! إجابة صحيحة، لقد ربحت نجمة!',wrong:'لا بأس، حاول مرة أخرى.',done:'انتهت القصة! أحسنت 🌟',no:'لم نجد هذه القصة. جرّب كلمة أخرى.',ad:'مساحة إعلانية',howTitle:'🎈 طريقة اللعب',howText:'افتح القصة واستمع إليها ثم أجب عن السؤال. الإجابة الصحيحة تمنحك نجمة وتطلق البالونات.',footer:'قصص صغيرة، دروس كبيرة.',storiesData:{
+moon:['رحلة إلى القمر','حان وقت النوم. كان علي الصغير ينظر إلى القمر من سريره، وفجأة توقفت سحابة ناعمة عند النافذة وقالت: هيا نذهب في رحلة. ركب علي السحابة وارتفعا بهدوء في السماء. كانت أضواء البيوت تنطفئ، والطيور والأسماك والأرنب الصغير نائمة. ابتسم القمر وقال: الجميع يستريح الآن. أغمض عينيك وخذ نفساً عميقاً. أعادت السحابة علي إلى سريره، فابتسم ونام نوماً هنيئاً. تصبح على خير!','رسالة جميلة: الراحة والنوم الجيد مهمان.','على ماذا ركب علي؟',['سحابة','قارب','سيارة'],'سحابة'],
+turtle:['السلحفاة الصبورة','زرعت سلحفاة صغيرة بذرة في تربة الحديقة. كانت تسقيها كل صباح وتنتظر. مرت أيام ولم يظهر شيء، وقال أصدقاؤها إن البذرة لن تنمو. لكنها لم تستسلم. وفي صباح جميل ظهر نبات أخضر صغير. فرحت السلحفاة واعتنت به حتى أصبح شجرة جميلة.','الدرس: الصبر والمثابرة ثمارهما جميلة.','ماذا زرعت السلحفاة؟',['بذرة','حجراً','لعبة'],'بذرة'],
+bird:['العصفورة الكريمة','وجدت عصفورة صغيرة قطعة خبز في الحديقة. وفي طريقها قابلت صديقتها الجائعة، فقسمت الخبز وأعطتها نصفه. أكلتا معاً بسعادة. وفي اليوم التالي أحضرت الصديقة لها حبوباً لذيذة، وأصبحت صداقتهما أقوى.','الدرس: المشاركة تزيد المحبة والصداقة.','ماذا أعطت العصفورة صديقتها؟',['نصف الخبز','زهرة','لعبة'],'نصف الخبز'],
+glass:['الكأس المكسور','كانت شانزة تلعب في المنزل فاصطدمت بالطاولة وسقط كأس أمها المفضل وانكسر. خافت وفكرت أن تلوم القطة، لكنها تشجعت وأخبرت أمها بالحقيقة. احتضنتها أمها وقالت: يمكن شراء كأس جديد، لكن الصدق ثمين. لا تلمسي الزجاج المكسور وناديني.','الدرس: قل الحقيقة دائماً وابتعد عن الزجاج المكسور.','ماذا قالت شانزة لأمها؟',['الحقيقة','كذبة','لا شيء'],'الحقيقة'],
+fox:['الثعلب الصغير والنجمة الضائعة','وجد ثعلب صغير في غابة ثلجية نجمة ضائعة لا تعرف طريق العودة إلى السماء. حملها بلطف وصعد بها تلاً عالياً. كان الطريق طويلاً، لكنه لم يستسلم. وعندما وصلا إلى القمة أضاءت النجمة وعادت إلى السماء، وصارت تلمع للثعلب كل ليلة.','الدرس: مساعدة المحتاج عمل طيب.','من ساعد الثعلب؟',['نجمة','أسد','أرنب'],'نجمة'],
+ant:['النملة الصغيرة','كانت نملة صغيرة تحمل قطعة خبز كبيرة إلى بيتها. كانت القطعة ثقيلة وتسقط منها مراراً. طلبت منها بعض النملات أن تستسلم، لكنها حاولت مرة أخرى. جاءت صديقاتها لمساعدتها، وحملن الخبز معاً حتى وصلن إلى البيت.','الدرس: العمل الجاد والتعاون يجعلان الصعب سهلاً.','ماذا كانت النملة تحمل؟',['خبزاً','زهرة','حجراً'],'خبزاً']}}
+L.es={dir:'ltr',name:'Cuentos Bonitos',tag:'Un mundo mágico para pequeños lectores',hero:'¡Escucha un cuento y colecciona sonrisas! ✨',intro:'Cada cuento trae una idea nueva, una bonita lección y muchas sonrisas.',read:'Leer cuentos ↓',how:'¿Cómo jugar?',stories:'Cuentos bonitos de hoy 🌼',hint:'Abre tu cuento favorito y escúchalo.',search:'🔎 Buscar cuentos...',all:'Todos',bed:'Antes de dormir',lessonFilter:'Buenas lecciones',readLabel:'Cuentos abiertos',starLabel:'Estrellas ganadas',quizLabel:'Respuestas correctas',play:'▶ Escuchar cuento',pause:'⏸ Pausar',resume:'▶ Continuar',stop:'⏹ Detener',wait:'Pulsa para escuchar este cuento.',correct:'🎉 ¡Muy bien! Respuesta correcta. ¡Has ganado una estrella!',wrong:'¡No pasa nada! Inténtalo otra vez.',done:'¡Cuento terminado! 🌟',no:'No encontramos ese cuento. Prueba otra palabra.',ad:'Espacio publicitario',howTitle:'🎈 Cómo jugar',howText:'Abre un cuento, escúchalo y responde la pregunta. Una respuesta correcta te da una estrella y hace volar globos.',footer:'Cuentos pequeños, grandes lecciones.',storiesData:{
+moon:['Un viaje a la luna','Era hora de dormir. El pequeño Ali miraba la luna desde su cama cuando una nube suave llegó a su ventana y susurró: “Ven, vamos de paseo”. Ali subió a la nube, que flotó lentamente por el cielo. Las luces de las casas se apagaban y los pájaros, los peces y un conejito dormían. La luna sonrió y dijo: “Todos descansan. Cierra los ojos y respira profundamente”. La nube llevó a Ali de vuelta a su cama. Sonrió y se quedó dormido. ¡Buenas noches!','Mensaje: Descansar y dormir bien es importante.','¿En qué viajó Ali?',['En una nube','En un barco','En un coche'],'En una nube'],
+turtle:['La tortuga paciente','Una tortuguita plantó una semilla en el jardín. Cada mañana la regaba y esperaba. Pasaron muchos días y no creció nada. Sus amigos dijeron que nunca crecería, pero ella no se rindió. Una mañana apareció un pequeño brote verde. La tortuga se alegró y lo cuidó hasta que se convirtió en un hermoso árbol.','Lección: La paciencia y la constancia dan buenos frutos.','¿Qué plantó la tortuga?',['Una semilla','Una piedra','Un juguete'],'Una semilla'],
+bird:['El pájaro generoso','Un pajarito encontró un trozo de pan en el jardín. En el camino vio a una amiga que tenía hambre. Partió el pan y compartió la mitad con ella. Comieron juntas felices. Al día siguiente, su amiga le llevó unas semillas deliciosas y su amistad se hizo más fuerte.','Lección: Compartir hace crecer el amor y la amistad.','¿Qué compartió el pájaro?',['Medio pan','Una flor','Un juguete'],'Medio pan'],
+glass:['El vaso roto','Shanza jugaba en casa cuando golpeó la mesa y el vaso favorito de su madre cayó y se rompió. Tuvo miedo y pensó en culpar al gato, pero reunió valor y dijo la verdad. Su madre la abrazó y le dijo: “Un vaso se puede reemplazar, pero la honestidad es muy valiosa. No toques los cristales rotos; llámame”.','Lección: Di siempre la verdad y ten cuidado con los objetos rotos.','¿Qué le dijo Shanza a su madre?',['La verdad','Una mentira','Nada'],'La verdad'],
+fox:['El zorrito y la estrella perdida','En un bosque nevado, un zorrito encontró una pequeña estrella que había perdido el camino a casa. La tomó con cuidado y subió una colina alta. El camino era largo, pero no se rindió. Al llegar a la cima, la estrella brilló y volvió al cielo. Desde entonces, brilló para el zorrito cada noche.','Lección: Ayudar a quien lo necesita es algo bueno.','¿A quién ayudó el zorro?',['A una estrella','A un león','A un conejo'],'A una estrella'],
+ant:['La pequeña hormiga','Una hormiguita llevaba un trozo grande de pan a casa. Pesaba mucho y se le caía una y otra vez. Algunas hormigas le dijeron que se rindiera, pero decidió intentarlo de nuevo. Sus amigas llegaron para ayudar y juntas llevaron el pan a casa.','Lección: El esfuerzo y el trabajo en equipo facilitan las tareas difíciles.','¿Qué llevaba la hormiga?',['Pan','Una flor','Una piedra'],'Pan']}}
+L.hi={dir:'ltr',name:'प्यारी कहानियाँ',tag:'नन्हे पाठकों के लिए एक प्यारी दुनिया',hero:'कहानी सुनो, मुस्कान पाओ! ✨',intro:'हर कहानी में एक नया विचार, एक सुंदर सीख और ढेर सारी मुस्कानें।',read:'कहानियाँ पढ़ें ↓',how:'कैसे खेलें?',stories:'आज की प्यारी कहानियाँ 🌼',hint:'अपनी पसंद की कहानी खोलें और सुनें।',search:'🔎 कहानी खोजें...',all:'सभी',bed:'सोने से पहले',lessonFilter:'अच्छी सीख',readLabel:'खोली गई कहानियाँ',starLabel:'कमाए गए सितारे',quizLabel:'सही जवाब',play:'▶ कहानी सुनें',pause:'⏸ रोकें',resume:'▶ फिर चलाएँ',stop:'⏹ बंद करें',wait:'कहानी सुनने के लिए दबाएँ।',correct:'🎉 शाबाश! सही जवाब। आपने एक सितारा जीता!',wrong:'कोई बात नहीं! फिर कोशिश करें।',done:'कहानी पूरी हुई! 🌟',no:'कोई कहानी नहीं मिली। दूसरा शब्द आज़माएँ।',ad:'विज्ञापन स्थान',howTitle:'🎈 खेलने का तरीका',howText:'कहानी खोलें, सुनें और नीचे सवाल का जवाब दें। सही जवाब पर सितारा मिलेगा और गुब्बारे उड़ेंगे।',footer:'छोटी कहानियाँ, बड़ी सीख।',storiesData:{
+moon:['चाँद की सैर','सोने का समय हो गया था। छोटा अली अपने बिस्तर से चाँद देख रहा था। तभी एक मुलायम बादल खिड़की पर आया और बोला, “चलो, सैर पर चलते हैं।” अली बादल पर बैठ गया और बादल धीरे-धीरे आसमान में उड़ने लगा। घरों की रोशनी बुझ रही थी। चिड़ियाँ, मछलियाँ और छोटा खरगोश सो रहे थे। चाँद ने कहा, “सब आराम कर रहे हैं। आँखें बंद करो और गहरी साँस लो।” बादल अली को वापस बिस्तर पर ले आया और वह मीठी नींद सो गया। शुभ रात्रि!','संदेश: आराम और अच्छी नींद ज़रूरी है।','अली किस पर बैठा?',['बादल','नाव','गाड़ी'],'बादल'],
+turtle:['धैर्यवान कछुआ','एक छोटे कछुए ने बगीचे की मिट्टी में बीज बोया। वह हर सुबह पानी देता और इंतज़ार करता। कई दिन बीत गए, लेकिन कुछ नहीं उगा। दोस्तों ने कहा कि बीज नहीं उगेगा, पर कछुए ने हार नहीं मानी। एक सुबह छोटा हरा पौधा निकला। कछुआ खुश हुआ और उसकी देखभाल करता रहा, जब तक वह सुंदर पेड़ नहीं बन गया।','सीख: धैर्य और मेहनत का फल मीठा होता है।','कछुए ने क्या बोया?',['बीज','पत्थर','खिलौना'],'बीज'],
+bird:['मिल बाँटने वाली चिड़िया','एक दिन छोटी चिड़िया को बगीचे में रोटी मिली। रास्ते में उसे अपनी भूखी सहेली मिली। चिड़िया ने रोटी के दो हिस्से किए और आधी सहेली को दे दी। दोनों ने खुशी से खाना खाया। अगले दिन सहेली उसके लिए स्वादिष्ट दाने लाई और उनकी दोस्ती और गहरी हो गई।','सीख: बाँटने से प्यार और दोस्ती बढ़ती है।','चिड़िया ने क्या बाँटा?',['आधी रोटी','फूल','खिलौना'],'आधी रोटी'],
+glass:['टूटा हुआ गिलास','शान्ज़ा घर में खेल रही थी, तभी मेज़ से टकराकर उसकी माँ का पसंदीदा गिलास टूट गया। वह डर गई और बिल्ली को दोष देने की सोचने लगी, लेकिन उसने हिम्मत करके माँ को सच बता दिया। माँ ने उसे गले लगाया और कहा, “गिलास फिर आ सकता है, लेकिन ईमानदारी बहुत कीमती है। टूटे काँच को मत छूना, मुझे बुलाना।”','सीख: हमेशा सच बोलो और टूटी चीज़ों से सावधान रहो।','शान्ज़ा ने माँ को क्या बताया?',['सच','झूठ','कुछ नहीं'],'सच'],
+fox:['छोटी लोमड़ी और खोया तारा','बर्फ़ीले जंगल में छोटी लोमड़ी को एक तारा मिला जो घर का रास्ता भूल गया था। लोमड़ी उसे लेकर ऊँची पहाड़ी पर चढ़ी। रास्ता लंबा था, लेकिन उसने हार नहीं मानी। चोटी पर पहुँचकर तारा चमका और आसमान में लौट गया। तब से वह हर रात लोमड़ी के लिए चमकता है।','सीख: ज़रूरतमंद की मदद करना अच्छी बात है।','लोमड़ी ने किसकी मदद की?',['तारे','शेर','खरगोश'],'तारे'],
+ant:['नन्ही चींटी','एक छोटी चींटी रोटी का बड़ा टुकड़ा घर ले जा रही थी। टुकड़ा बहुत भारी था और बार-बार गिरता था। कुछ चींटियों ने हार मानने को कहा, लेकिन उसने फिर कोशिश की। उसकी सहेलियाँ मदद के लिए आईं और सबने मिलकर रोटी घर पहुँचा दी।','सीख: मेहनत और मिल-जुलकर काम करने से मुश्किल आसान होती है।','चींटी क्या ले जा रही थी?',['रोटी','फूल','पत्थर'],'रोटी']}}
+L.fr={...L.en,name:'Jolies Histoires',tag:'Un monde merveilleux pour les petits lecteurs',hero:'Écoute une histoire et collectionne les sourires ! ✨',intro:'Chaque histoire apporte une idée nouvelle et une belle leçon.',read:'Lire les histoires ↓',how:'Comment jouer ?',stories:'Les jolies histoires du jour 🌼',hint:'Ouvre ton histoire préférée et écoute-la.',search:'🔎 Rechercher une histoire...',all:'Toutes',bed:'Avant de dormir',lessonFilter:'Belles leçons',readLabel:'Histoires ouvertes',starLabel:'Étoiles gagnées',quizLabel:'Bonnes réponses',play:'▶ Écouter',pause:'⏸ Pause',resume:'▶ Reprendre',stop:'⏹ Arrêter',wait:'Appuie pour écouter cette histoire.',correct:'🎉 Bravo ! Bonne réponse. Tu as gagné une étoile !',wrong:'Ce n’est pas grave ! Réessaie.',done:'Histoire terminée ! 🌟',no:'Aucune histoire trouvée. Essaie un autre mot.',ad:'Espace publicitaire',howTitle:'🎈 Comment jouer',howText:'Ouvre une histoire, écoute-la puis réponds à la question. Une bonne réponse te donne une étoile et fait voler des ballons.',footer:'Petites histoires, grandes leçons.'};
+const select=document.getElementById('languageSelect');
+function apply(lang){const d=L[lang]||L.en;document.getElementById('stopAllBtn').click();document.documentElement.lang=lang;document.documentElement.dir=d.dir;document.body.dir=d.dir;
+const set=(sel,val)=>{const el=document.querySelector(sel);if(el&&val)el.textContent=val};
+set('.brand span:last-child',d.name);set('.eyebrow',d.tag);set('.hero h1',d.hero);set('.hero p',d.intro);set('.hero-cta .btn-light',d.read);set('.hero-cta .btn-glass',d.how);set('#stories .section-head h2',d.stories);set('#stories .section-head p',d.hint);document.getElementById('searchInput').placeholder=d.search;
+const opts=document.querySelectorAll('#filterSelect option');opts[0].textContent=d.all;opts[1].textContent=d.bed;opts[2].textContent=d.lessonFilter;
+const stats=document.querySelectorAll('.stat span');[d.readLabel,d.starLabel,d.quizLabel].forEach((x,i)=>stats[i].textContent=x);
+document.querySelectorAll('.ad-slot').forEach(x=>{const small=x.querySelector('small');if(small)small.textContent='ADVERTISEMENT';x.childNodes[x.childNodes.length-1].textContent=d.ad});
+const how=document.querySelector('#howto');if(how){how.querySelector('h2').textContent=d.howTitle;how.querySelector('p').textContent=d.howText}
+const footer=document.querySelector('.footer');if(footer){const divs=footer.querySelectorAll('div');if(divs[1])divs[1].textContent=d.name;if(divs[2])divs[2].textContent=d.footer;}
+document.querySelectorAll('.story').forEach(card=>{let a=d.storiesData?.[card.dataset.id]||L.en.storiesData[card.dataset.id];if(!a)return;card.querySelector('.story-title').textContent=a[0];const meta=card.querySelector('.story-meta');if(meta){const spans=meta.querySelectorAll('span');if(spans[0])spans[0].textContent=lang==='en'?(card.dataset.category==='bedtime'?'Bedtime story':'A good lesson'):lang==='ar'?(card.dataset.category==='bedtime'?'قصة قبل النوم':'درس جميل'):lang==='es'?(card.dataset.category==='bedtime'?'Cuento para dormir':'Una buena lección'):lang==='hi'?(card.dataset.category==='bedtime'?'सोने से पहले':'अच्छी सीख'):(card.dataset.category==='bedtime'?'سونے والی کہانی':'اچھا سبق');if(spans[1])spans[1].textContent=lang==='en'?'⏱ 1–2 min':lang==='ar'?'⏱ ١–٢ دقيقة':lang==='es'?'⏱ 1–2 min':lang==='hi'?'⏱ १–२ मिनट':'⏱ تقریباً ۱–۲ منٹ';}const txt=card.querySelector('.story-text');txt.innerHTML='';const para=document.createElement('p');para.textContent=a[1];txt.appendChild(para);card.querySelector('.lesson').textContent='🌟 '+a[2];const q=card.querySelector('.quiz');q.dataset.answer=a[5];q.dataset.options=a[4].join('|');q.dataset.done='';q.querySelector('h3').textContent='❓ '+a[3];
+const ans=q.querySelector('.answers');ans.innerHTML='';a[4].forEach(opt=>{let b=document.createElement('button');b.type='button';b.className='answer';b.textContent=opt;b.addEventListener('click',()=>{if(q.dataset.done==='yes')return;if(opt===q.dataset.answer){q.dataset.done='yes';b.classList.add('correct');q.querySelector('.quiz-msg').textContent=d.correct;const key=card.dataset.id;if(!window.pkStars[key]){window.pkStars[key]=1;window.pkCorrect++;localStorage.setItem('pk_stars',JSON.stringify(window.pkStars));localStorage.setItem('pk_correct',String(window.pkCorrect));document.getElementById('starCount').textContent=Object.keys(window.pkStars).length+' ⭐';document.getElementById('quizCount').textContent=window.pkCorrect}balloons(q.querySelector('.balloon-burst'))}else{b.classList.add('wrong');q.querySelector('.quiz-msg').textContent=d.wrong;setTimeout(()=>b.classList.remove('wrong'),650)}});ans.appendChild(b)});q.querySelector('.quiz-msg').textContent='';q.querySelector('.balloon-burst').innerHTML='';
+card.querySelector('.playBtn').textContent=d.play;card.querySelector('.pauseBtn').textContent=d.pause;card.querySelector('.resumeBtn').textContent=d.resume;card.querySelector('.stopBtn').textContent=d.stop;card.querySelector('.audio-status').textContent=d.wait;
+});document.getElementById('noResults').textContent=d.no;document.getElementById('stopAllBtn').textContent='⏹ '+(lang==='en'?'Stop audio':lang==='ar'?'إيقاف الصوت':lang==='es'?'Detener audio':lang==='hi'?'आवाज़ बंद':lang==='fr'?'Arrêter le son':'آواز بند');
+window.pkLang=lang;window.pkVoiceLang={ur:'ur-PK',en:'en-US',ar:'ar-SA',es:'es-ES',hi:'hi-IN',fr:'fr-FR'}[lang]||'en-US';if(window.speechSynthesis)window.speechSynthesis.cancel();
+}
+window.pkStars={};try{window.pkStars=JSON.parse(localStorage.getItem('pk_stars')||'{}')}catch(e){}window.pkCorrect=Number(localStorage.getItem('pk_correct')||0);
+select.addEventListener('change',()=>apply(select.value));apply('ur');
+// Patch speech language and voice selection for the selected story language.
+const oldSpeak=window.SpeechSynthesisUtterance; // language is set in the original playback handler via its global hook below
+const observer=new MutationObserver(()=>{});observer.observe(document.getElementById('storyList'),{subtree:true,childList:true});
+})();
+</script>
+
+</body>
+</html>
